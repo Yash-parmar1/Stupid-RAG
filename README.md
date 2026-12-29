@@ -1,0 +1,1 @@
+A local RAG study assistant that answers questions from your own PDFs, slides and documents, using Qwen 3.5 4B through Ollama. It has separate libraries for exam notes and for security and networking references, shows the source chunks behind its answers, and offers mark-based answer styles, quizzes and summaries. Built with Python, LangChain and ChromaDB
